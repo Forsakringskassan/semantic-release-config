@@ -42,7 +42,7 @@
     "@forsakringskassan/eslint-config": "15.14.7",
     "@forsakringskassan/eslint-config-cli": "15.14.7",
     "@forsakringskassan/eslint-config-typescript": "15.14.0",
-    "@forsakringskassan/prettier-config": "3.7.15",
+    "@forsakringskassan/prettier-config": "3.7.17",
     "@html-validate/release-scripts": "7.6.22",
     "@types/node": "22.20.7",
     "@typescript/native": "npm:typescript@7.0.2",
