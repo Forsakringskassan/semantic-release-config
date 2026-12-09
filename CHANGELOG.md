@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 3.12.16 (2026-12-09)
+
+### Bug Fixes
+
+* **deps:** update dependency semantic-release-lerna to v3.9.1 fda6158
+
 ## 3.12.15 (2026-11-24)
 
 ### Bug Fixes
